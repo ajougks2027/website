@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://ajougks2027.atoevsoki.workers.dev/sitemap.xml
